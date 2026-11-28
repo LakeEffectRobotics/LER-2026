@@ -63,7 +63,8 @@ public class Pose extends SubsystemBase {
 	if(info.hb == info.lastHb
 	   || (pose[Camera.BOTPOSE_X_INDEX] == 0.0 && pose[Camera.BOTPOSE_Y_INDEX] == 0.0)
 	   || noCameraMode
-	   || pose[Camera.BOTPOSE_TAG_COUNT_INDEX] < 2) {
+	   // || pose[Camera.BOTPOSE_TAG_COUNT_INDEX] < 2
+	   ) {
 	    return false;
 	} else {
 	    if((Math.abs(rPose.getX() - pose[Camera.BOTPOSE_X_INDEX]) >= 1.0
