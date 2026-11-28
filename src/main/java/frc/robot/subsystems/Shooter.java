@@ -108,7 +108,7 @@ public class Shooter extends SubsystemBase
     /**
      * speed constants
      **/
-    private static final double IDLE_SPEED =  4.8; // speed to spin shooter motors at while in STANDBY mode
+    private static final double IDLE_SPEED =  0.0; // speed to spin shooter motors at while in IDLE mode
     private static final double CONVEYOR_SPEED = 1.0;
 
 
